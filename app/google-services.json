@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864536001860",
+    "project_id": "moviebookexplorer-1d5b2",
+    "storage_bucket": "moviebookexplorer-1d5b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864536001860:android:a02f7a8443241b458beb11",
+        "android_client_info": {
+          "package_name": "com.scu.moviebookexplorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO9JSuZtOFk4lBU4jxVwvqt-Isp-pO2WI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
